@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="James Kehinde" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./main.css" />
+    <script src="./index.js" defer></script>
+    <title>Profile Card</title>
+  </head>
+  <body>
+    <main class="page">
+      <article class="card" aria-labelledby="profile-name" data-testid="test-profile-card">
+        <header class="card-header">
+          <div class="avatar-ring" aria-hidden="true">
+            <img
+              src="http://res.cloudinary.com/dvlzzkhh1/image/upload/v1753300410/profilePics_Savey/bisgqo8ufuq1pwptvmuh.jpg"
+              alt="Profile picture of Mr MRF Dev"
+              class="avatar"
+              data-testid="test-user-avatar"
+            />
+          </div>
+
+          <div class="profile-text">
+            <h1 id="profile-name" class="profile-name" data-testid="test-user-name">Mr MRF Dev</h1>
+            <p class="profile-stack" data-testid="test-user-stack">Front-End Developer</p>
+          </div>
+        </header>
+
+        <section class="bio" data-testid="test-user-bio">
+          <p>
+            I am a good listener and learner, able to communicate well with a
+            group and on an individual level. I always seek to achieve a high
+            standard in whatever work I undertake.
+          </p>
+        </section>
+
+        <section class="meta-row">
+          <section class="prefs" aria-labelledby="hobbies-heading" data-testid="test-user-hobbies">
+            <h2 id="hobbies-heading" class="prefs-title">Hobbies</h2>
+            <ul class="pref-list">
+              <li class="pref-item">Designing UIs</li>
+              <li class="pref-item">Open-source</li>
+              <li class="pref-item">Photography</li>
+            </ul>
+          </section>
+
+          <section class="prefs" aria-labelledby="dislikes-heading" data-testid="test-user-dislikes">
+            <h2 id="dislikes-heading" class="prefs-title">Dislikes</h2>
+            <ul class="pref-list">
+              <li class="pref-item">Poor documentation</li>
+              <li class="pref-item">Unreliable deadlines</li>
+              <li class="pref-item">Bugs in production</li>
+            </ul>
+          </section>
+        </section>
+
+        <section class="social-row" data-testid="test-user-social-links" aria-label="Social links">
+          <a class="social-btn" href="https://github.com/Jhaemis-hack" target="_blank" aria-label="GitHub" data-testid="test-user-social-github">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="" />
+          </a>
+          <a class="social-btn" href="https://www.linkedin.com/in/kehindeleke/" target="_blank" aria-label="LinkedIn" data-testid="test-user-social-linkedin">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="" />
+          </a>
+        </section>
+
+        <footer class="card-footer">
+          <div class="time-section" aria-live="polite">
+            <span id="current-time"></span>
+          </div>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
